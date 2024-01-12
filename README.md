@@ -1,22 +1,40 @@
-# mensa_meet_app
+# Mensa Meet App
 
-Unser Github Repo:
-https://github.com/nrbebayt/MensaMeetApp
-Getestet auf: Pixel 3a API 29 (Android 10.0("Q") | x86)
-Getestet auf: Pixel 3a API 30 (Android 11.0("R") | x86)
-Unser Github Repo (öffentlich):
+Developed in 2024, this mobile application built with **Flutter** helps students coordinate lunch meetups at their university cafeteria (Mensa). Users can pick their campus, choose a specific spot on an interactive seating map, and set a date and time to meet up with fellow students.
+Note: This project is currently a Proof of Concept. While the core UI and primary user flows are in place, several features are not fully integrated.
 
+## Running the Project
 
+- **Android APK:** Install and run the precompiled `mensa-meet.apk` directly on your Android device.
+- **From Source:** 
+  1. Ensure you have the [Flutter SDK](https://flutter.dev) installed.
+  2. Clone the repository and fetch dependencies:
+     ```bash
+     git clone <your-repo-url>
+     cd mensa-meet-app
+     flutter pub get
+     ```
+  3. Run the app on an emulator or connected device:
+     ```bash
+     flutter run
+     ```
 
-## Getting Started
+## Core Features
 
-This project is a starting point for a Flutter application.
+### Campus Selection
+- **Multi-Campus Support:** Browse and select your specific university campus to view the corresponding Mensa location.
+- **Location Filtering:** Automatically filters available seating layouts and active student meetups based on the chosen campus.
 
-A few resources to get you started if this is your first Flutter project:
+### Interactive Seating Map
+- **Visual Floor Plan:** View the layout of tables and seats inside the selected Mensa.
+- **Seat Selection:** Tap to claim a specific table or seat so friends and other students know exactly where to find you.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Meetup Scheduling
+- **Date & Time Picker:** Set the exact date and time window for your lunch break.
+- **Student Coordination:** Share your scheduled meetup details (campus, table/seat, and time) so other students can join you.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+- **Framework:** Flutter (Dart)
+- **Backend / Database:** *[Add your backend here, e.g., Firebase / Supabase / REST API]*
+- **State Management:** *[Add your state management here, e.g., Provider / Riverpod / BLoC]*
